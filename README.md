@@ -44,7 +44,7 @@ LLD-Projects/
 |----------|----------|:--------:|:------:|
 | Behavioral | Memento | 1 | ✅ |
 | Behavioral | Observer | 1 | ✅ |
-| Behavioral | Strategy | 0 | ⏳ |
+| Behavioral | Strategy | 1 | ✅ |
 | Behavioral | Command | 0 | ⏳ |
 | Behavioral | State | 0 | ⏳ |
 | Behavioral | Mediator | 0 | ⏳ |
@@ -93,19 +93,43 @@ LLD-Projects/
 
 ### ✅ Memento Pattern
 
-- Text Editor with Undo & Redo
-- UML Diagram
-- README Documentation
-- Sample Output
+**Project:** Text Editor
+
+**Concepts Covered**
+
+- Undo & Redo using Memento Pattern
+- Originator, Caretaker & Memento roles
+- State Restoration
+- UML Class Diagram
+- Project Documentation
+
+---
 
 ### ✅ Observer Pattern
 
-- YouTube Notification System
-- UML Diagram
-- README Documentation
-- Sample Output
+**Project:** YouTube Notification System
+
+**Concepts Covered**
+
+- Subject & Observer relationship
+- Subscribe / Unsubscribe mechanism
+- Automatic notifications
+- UML Class Diagram
+- Project Documentation
 
 ---
+
+### ✅ Strategy Pattern
+
+**Project:** Payment Gateway System
+
+**Concepts Covered**
+
+- Runtime strategy switching
+- Credit Card, UPI & Net Banking payment strategies
+- Open/Closed Principle (OCP)
+- UML Class Diagram
+- Project Documentation
 
 ## 📄 License
 
