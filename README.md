@@ -6,32 +6,47 @@ The objective of this repository is to strengthen software design fundamentals b
 
 ---
 
-## 📂 Repository Structure
+# 📂 Repository Structure
 
-```
+```text
 LLD-Projects/
-│
+
 ├── Behavioural Patterns/
 │   ├── Memento Pattern/
 │   │   └── Text_Editor/
 │   │
 │   ├── Observer Pattern/
-│   │   └── YouTube_Notification_System/
+│   │   └── Youtube_Notification/
 │   │
 │   ├── Strategy Pattern/
-│   └── ...
+│   │   └── Payment_Gateway/
+│   │
+│   ├── Command Pattern/
+│   │   └── TV_Remote_Control/
+│   │
+│   ├── State Pattern/
+│   ├── Iterator Pattern/
+│   ├── Template Method Pattern/
+│   ├── Mediator Pattern/
+│   ├── Chain of Responsibility Pattern/
+│   └── Visitor Pattern/
 │
 ├── Creational Patterns/
-│   ├── Factory Pattern/
+│   ├── Factory Method Pattern/
+│   ├── Abstract Factory Pattern/
 │   ├── Builder Pattern/
-│   └── ...
+│   ├── Prototype Pattern/
+│   └── Singleton Pattern/
 │
 ├── Structural Patterns/
-│   ├── Decorator Pattern/
 │   ├── Adapter Pattern/
-│   └── ...
+│   ├── Bridge Pattern/
+│   ├── Composite Pattern/
+│   ├── Decorator Pattern/
+│   ├── Facade Pattern/
+│   ├── Flyweight Pattern/
+│   └── Proxy Pattern/
 │
-├── .gitignore
 ├── LICENSE
 └── README.md
 ```
@@ -45,7 +60,7 @@ LLD-Projects/
 | Behavioral | Memento | 1 | ✅ |
 | Behavioral | Observer | 1 | ✅ |
 | Behavioral | Strategy | 1 | ✅ |
-| Behavioral | Command | 0 | ⏳ |
+| Behavioral | Command | ✅ | ⏳ |
 | Behavioral | State | 0 | ⏳ |
 | Behavioral | Mediator | 0 | ⏳ |
 | Behavioral | Iterator | 0 | ⏳ |
@@ -104,32 +119,6 @@ LLD-Projects/
 - Project Documentation
 
 ---
-
-### ✅ Observer Pattern
-
-**Project:** YouTube Notification System
-
-**Concepts Covered**
-
-- Subject & Observer relationship
-- Subscribe / Unsubscribe mechanism
-- Automatic notifications
-- UML Class Diagram
-- Project Documentation
-
----
-
-### ✅ Strategy Pattern
-
-**Project:** Payment Gateway System
-
-**Concepts Covered**
-
-- Runtime strategy switching
-- Credit Card, UPI & Net Banking payment strategies
-- Open/Closed Principle (OCP)
-- UML Class Diagram
-- Project Documentation
 
 ## 📄 License
 
