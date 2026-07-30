@@ -104,22 +104,6 @@ LLD-Projects/
 
 ---
 
-## 📌 Completed Projects
-
-### ✅ Memento Pattern
-
-**Project:** Text Editor
-
-**Concepts Covered**
-
-- Undo & Redo using Memento Pattern
-- Originator, Caretaker & Memento roles
-- State Restoration
-- UML Class Diagram
-- Project Documentation
-
----
-
 ## 📄 License
 
 This repository is licensed under the **MIT License**.
